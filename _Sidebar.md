@@ -1,0 +1,7 @@
+- [Home](Home)
+- [Установка сайта локально](Installation)
+- [Форк и деплой на GitHub Pages](Fork-and-Deploy)
+- [Контрибьютинг и улучшения](Contributing)
+- [FAQ и распространенные проблемы](FAQ)
+- [Лицензия и атрибуция](License)
+- [Контакты разработчиков](Contacts)
